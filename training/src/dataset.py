@@ -63,7 +63,7 @@ class NBAGameDataset(Dataset):
         y = torch.tensor(window[1:], dtype=torch.long)
 
         return x, y
-
+"""
 
 if __name__ == "__main__":
     # Local Smoke Test Configuration
@@ -93,3 +93,4 @@ if __name__ == "__main__":
     print(x_batch[0].tolist())
     print("First sample sequence target (Y) [Should be identical but shifted 1 position to the left]:")
     print(y_batch[0].tolist())
+"""
