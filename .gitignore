@@ -1,3 +1,6 @@
 /data/nba_games.db
 /models/nba_games_smart.pt
 
+/inference/build
+/inference/libtorch
+/inference/nba_engine
