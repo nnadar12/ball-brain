@@ -1,6 +1,6 @@
 /data/nba_games.db
 /models/nba_games_smart.pt
 
-/inference/build
+/inference/build/nba_engine
 /inference/libtorch
-/inference/nba_engine
+/inference/build/CMakeFiles
